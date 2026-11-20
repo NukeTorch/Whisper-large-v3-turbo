@@ -1,6 +1,6 @@
 # Whisper large-v3-turbo on NukeTorch
 
-OpenAI's Whisper large-v3-turbo, speech to text on one Mac with NukeTorch N1.0.4, through an OpenAI-compatible route (`POST /v1/audio/transcriptions`), beside a text model.
+OpenAI's Whisper large-v3-turbo, speech to text on one Mac with NukeTorch 1.0.4, through an OpenAI-compatible route (`POST /v1/audio/transcriptions`), beside a text model.
 
 **[Detailed benchmark report](benchmark/whisper_large_v3_turbo_M5.pdf)**
 
@@ -19,6 +19,10 @@ One MacBook Pro M5 Max with 48 GB, a text model loaded beside Whisper. Measured 
 - The speech model adds about 1.8 GB of memory.
 - Text comes first: a transcription waits while a chat request is generating, so text speed does not change. On a server that is always generating text, a transcription can wait about 25 seconds (measured on an earlier build).
 - In our runs the full speech suite took about 8 minutes on an M5 Max and 20 on an M4 Max.
+
+NukeTorch Enterprise runs one model across machines by pipeline parallelism. It is by invitation. Ask for an evaluation license:
+
+[![Request a NukeTorch Enterprise evaluation license](https://img.shields.io/badge/NukeTorch%20Enterprise-Request%20an%20evaluation%20license-121F47?style=for-the-badge)](mailto:contact@nuketorch.ai?subject=NukeTorch%20Enterprise%20evaluation%20request&body=Name%3A%0AOrganization%3A%0AMacs%20%28how%20many%2C%20which%20chips%2C%20memory%29%3A%0AModel%20or%20workload%3A%0A)
 
 ## Install
 
@@ -78,8 +82,6 @@ Before you measure: turn off Spotlight indexing (`sudo mdutil -a -i off`; turn i
 
 ## License
 
-NukeTorch N is free for personal use, schools and universities, and businesses and other organizations (not government entities or international organizations) that with their affiliates have less than US$10 million in revenue and fewer than 250 people, on up to 250 machines, each working alone. Everyone else may evaluate it for 30 days, then needs a commercial license: contact@nuketorch.ai. You may not offer its function itself to others: access to its API, or running, serving or fine-tuning models for them. Terms are in [LICENSE.md](https://github.com/NukeTorch/nuketorch/blob/n1.0.4/LICENSE.md). Whisper is MIT, by OpenAI.
-
-Names of models and engines belong to their makers; their makers do not endorse NukeTorch.
+NukeTorch is free for personal use, schools and universities, and businesses and other organizations (not government entities or international organizations) that with their affiliates have less than US$10 million in revenue and fewer than 250 people, on up to 250 machines, each working alone. Everyone else may evaluate it for 30 days, then needs a commercial license: contact@nuketorch.ai. You may not offer its function itself to others: access to its API, or running, serving or fine-tuning models for them. Terms are in [LICENSE.md](https://github.com/NukeTorch/nuketorch/blob/n1.0.4/LICENSE.md). Whisper is MIT, by OpenAI.
 
 **Powered by NukeTorch** · https://nuketorch.ai · Back to [NukeTorch/nuketorch](https://github.com/NukeTorch/nuketorch)
