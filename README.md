@@ -2,7 +2,7 @@
 
 OpenAI's Whisper large-v3-turbo, speech to text on one Mac with NukeTorch 1.0.4, through an OpenAI-compatible route (`POST /v1/audio/transcriptions`), beside a text model.
 
-**[Detailed benchmark report](benchmark/whisper_large_v3_turbo_M5.pdf)**
+**[Detailed benchmark report](https://nuketorch.ai/reports/whisper_large_v3_turbo_M5.pdf)**
 
 ## Benchmark summary
 
